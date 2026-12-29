@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none';">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0F1114">
+  <title>Gramora — 3D Printing Workshop Cost Tracking &amp; Telemetry</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="g-bg" aria-hidden="true"></div>
+
+  <div class="g-shell">
+    <header class="g-top">
+      <a class="g-brand" href="#top" aria-label="Gramora home">
+        <span class="g-logo" aria-hidden="true"><i></i></span>
+        <span class="g-word">Gramora</span>
+        <span class="g-beta-pill">Early beta</span>
+      </a>
+
+      <nav class="g-nav" aria-label="Sections">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#download">Download</a>
+        <a href="#install">Install</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </nav>
+
+      <div class="g-lang" role="group" aria-label="Language">
+        <button type="button" id="lang-en" class="g-lang-btn on" data-lang="en">EN</button>
+        <button type="button" id="lang-ro" class="g-lang-btn" data-lang="ro">RO</button>
+      </div>
+    </header>
+
+    <main id="top" class="g-main">
+      <!-- QR Pairing Context Banner (shown ONLY when #server=...&ticket=... is present & valid) -->
+      <section id="pair-banner" class="g-card g-pair hidden" aria-live="polite">
+        <div class="g-eyebrow" id="pair-eyebrow">CONNECT PHONE VIA QR</div>
+        <h2 id="pair-heading" class="g-h2">Connect your phone to Gramora</h2>
+        <p id="pair-desc" class="g-small g-muted">Follow the two steps below to link the Android app to your workshop.</p>
+
+        <div class="g-server-box">
+          <span class="g-xs g-muted" id="pair-server-label">Server address</span>
+          <code id="pair-server-url" class="g-mono"></code>
+        </div>
+
+        <ol class="g-pair-steps">
+          <li id="pair-step-1">1. Download the app</li>
+          <li id="pair-step-2">2. Open Gramora and connect</li>
+        </ol>
+
+        <div class="g-pair-actions">
+          <a
+            id="btn-download-android-pair"
+            class="g-btn secondary lg"
+            href="https://github.com/burcuselgrigore30121/gramora-releases/releases/latest/download/Gramora.apk"
+            rel="noopener noreferrer"
+          >1. Download Gramora for Android</a>
+
+          <a
+            id="btn-open-connect-top"
+            class="g-btn primary lg"
+            href="#"
+          >2. Open Gramora and connect</a>
+        </div>
+
+        <p id="pair-already-note" class="g-xs g-muted">The pairing ticket stays strictly inside your browser URL fragment (#) and is never sent to any external service.</p>
+      </section>
+
+      <!-- Invalid Pairing Notice -->
+      <section id="pair-invalid" class="g-card g-warn hidden" role="alert">
+        <p id="pair-invalid-text" class="g-small">The pairing link is incomplete or invalid. Generate a fresh QR code from Gramora desktop.</p>
+      </section>
+
+      <!-- Hero / What is Gramora -->
+      <section class="g-hero">
+        <div class="g-early-banner" role="note">
+          <span class="g-dot" aria-hidden="true"></span>
+          <span id="early-access-note">Early access — this is an early beta.</span>
+        </div>
+
+        <h1 id="hero-title">Cost tracking and telemetry for 3D printing workshops</h1>
+        <p id="hero-sub" class="g-lead">
+          Gramora tracks Bambu Lab printers (plus Klipper, PrusaLink, and OctoPrint), AMS slots, filament spools,
+          multi-plate projects, client quotes, and workshop finances. Run it locally on your computer or sync across
+          desktop and Android with an optional cloud account.
+        </p>
+
+        <div class="g-hero-actions">
+          <a href="#download" class="g-btn primary lg" id="hero-download-cta">Download Gramora</a>
+          <a
+            id="link-web-demo"
+            href="https://burcuselgrigore30121.github.io/gramora-demo/"
+            class="g-btn secondary lg"
+            rel="noopener noreferrer"
+          >Try web demo</a>
+        </div>
+      </section>
+
+      <!-- What it does -->
+      <section id="features" class="g-section">
+        <div class="g-section-head">
+          <span class="g-eyebrow">WHAT IT DOES</span>
+          <h2 class="g-h2">Built for day-to-day 3D printing work</h2>
+        </div>
+
+        <ul class="g-feature-grid">
+          <li class="g-feature-card">
+            <h3>Printers &amp; live telemetry</h3>
+            <p>Monitors Bambu Lab printers over local LAN (with Klipper, PrusaLink, and OctoPrint support). Local printer credentials never leave your computer.</p>
+          </li>
+          <li class="g-feature-card">
+            <h3>AMS slots &amp; filament spools</h3>
+            <p>Tracks remaining grams per spool, material prices, and active AMS assignments with barcode/QR scanning on desktop and Android.</p>
+          </li>
+          <li class="g-feature-card">
+            <h3>Slicer cost calculator</h3>
+            <p>Imports <code>.gcode.3mf</code> and <code>.gcode</code> files to calculate filament, electricity, printer wear, labor, markup, and VAT.</p>
+          </li>
+          <li class="g-feature-card">
+            <h3>Projects &amp; client quotes</h3>
+            <p>Groups plates into client projects, records failed or reprinted runs, and exports clean PDF quotes.</p>
+          </li>
+          <li class="g-feature-card">
+            <h3>Workshop finances</h3>
+            <p>Tracks accepted orders, payments, receivables, filament purchases, and net profit with CSV and Excel exports.</p>
+          </li>
+          <li class="g-feature-card">
+            <h3>Local-first or synced</h3>
+            <p>Use Gramora completely offline on Windows or Linux, or sign in to sync your workshop live across computers and Android.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Screenshots (demo only, fictitious data) -->
+      <section id="screenshots" class="g-section">
+        <div class="g-section-head">
+          <span class="g-eyebrow">SCREENSHOTS</span>
+          <h2 class="g-h2">Inside the demo workspace</h2>
+          <p class="g-small g-muted">Captured from Gramora Demo Mode using fictitious workshops, clients, and spools.</p>
+        </div>
+
+        <div class="g-shots-grid">
+          <figure class="g-shot">
+            <img src="screenshots/dashboard.png" alt="Gramora home view showing Bambu Lab P1S live print progress and AMS slots A1 to A4" loading="lazy">
+            <figcaption>Live printer status, active plate cost, and AMS filament slots</figcaption>
+          </figure>
+          <figure class="g-shot">
+            <img src="screenshots/projects.png" alt="Gramora project costing view with plate breakdown and client quote pricing" loading="lazy">
+            <figcaption>Project plates, production cost, markup, and PDF quote export</figcaption>
+          </figure>
+          <figure class="g-shot">
+            <img src="screenshots/spools-ams.png" alt="Gramora Spools and AMS screen showing remaining filament weights and per-gram prices" loading="lazy">
+            <figcaption>AMS slot assignments and remaining filament spool inventory</figcaption>
+          </figure>
+          <figure class="g-shot">
+            <img src="screenshots/finance.png" alt="Gramora Finance view showing sales, production cost, profit, and workshop expenses" loading="lazy">
+            <figcaption>Monthly sales, production cost breakdown, receipts, and expenses</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Android Priority Section (highlighted on Android devices or QR pairing) -->
+      <section id="android-section" class="g-card g-android-spotlight hidden">
+        <div class="g-eyebrow" id="android-eyebrow">ANDROID · APK</div>
+        <h2 id="android-heading" class="g-h2">Gramora for Android</h2>
+        <p id="android-desc" class="g-small g-muted">Download the latest Android APK, install it, then connect in one tap.</p>
+
+        <div class="g-stack-actions">
+          <a
+            id="btn-download-android"
+            class="g-btn primary lg"
+            href="https://github.com/burcuselgrigore30121/gramora-releases/releases/latest/download/Gramora.apk"
+            rel="noopener noreferrer"
+          >Download Gramora for Android</a>
+
+          <a
+            id="btn-open-connect-after"
+            class="g-btn secondary lg hidden"
+            href="#"
+          >Open Gramora and connect</a>
+        </div>
+
+        <ol class="g-steps" id="android-steps">
+          <li id="step-1">Tap “Download Gramora for Android” and open the downloaded Gramora.apk file.</li>
+          <li id="step-2">If Android prompts you, enable “Install unknown apps” for your browser.</li>
+          <li id="step-3">After installation, open Gramora — or return here and tap “Open Gramora and connect”.</li>
+        </ol>
+      </section>
+
+      <!-- Download Section -->
+      <section id="download" class="g-section">
+        <div class="g-section-head">
+          <span class="g-eyebrow">DOWNLOAD</span>
+          <h2 class="g-h2">Get the latest beta release</h2>
+          <p class="g-small g-muted" id="release-version-line">
+            Direct downloads from GitHub Releases. Verify integrity with <code>SHA256SUMS.txt</code>.
+          </p>
+        </div>
+
+        <div class="g-dl-grid">
+          <article class="g-dl-card" id="card-windows">
+            <div class="g-dl-head">
+              <div>
+                <h3>Windows (x64)</h3>
+                <p class="g-xs g-muted">Per-user installer (<code>.exe</code>)</p>
+              </div>
+              <span class="g-size-tag" id="size-windows">—</span>
+            </div>
+            <a
+              id="link-windows"
+              class="g-btn primary"
+              href="https://github.com/burcuselgrigore30121/gramora-releases/releases/latest/download/Gramora-Setup-x64.exe"
+              rel="noopener noreferrer"
+            >Download Gramora-Setup-x64.exe</a>
+            <div class="g-hash-row">
+              <span class="g-hash-label">SHA-256</span>
+              <code class="g-hash-val" id="sha-windows">See SHA256SUMS.txt</code>
+            </div>
+          </article>
+
+          <article class="g-dl-card" id="card-linux-deb">
+            <div class="g-dl-head">
+              <div>
+                <h3>Ubuntu / Debian (amd64)</h3>
+                <p class="g-xs g-muted">System package (<code>.deb</code>) with menu launcher</p>
+              </div>
+              <span class="g-size-tag" id="size-linux-deb">—</span>
+            </div>
+            <a
+              id="link-linux-deb"
+              class="g-btn primary"
+              href="https://github.com/burcuselgrigore30121/gramora-releases/releases/latest/download/gramora_amd64.deb"
+              rel="noopener noreferrer"
+            >Download gramora_amd64.deb</a>
+            <div class="g-hash-row">
+              <span class="g-hash-label">SHA-256</span>
+              <code class="g-hash-val" id="sha-linux-deb">See SHA256SUMS.txt</code>
+            </div>
+          </article>
+
+          <article class="g-dl-card" id="card-linux-appimage">
+            <div class="g-dl-head">
+              <div>
+                <h3>Linux (x86_64 AppImage)</h3>
+                <p class="g-xs g-muted">Portable single-file binary (<code>.AppImage</code>)</p>
+              </div>
+              <span class="g-size-tag" id="size-linux-appimage">—</span>
+            </div>
+            <a
+              id="link-linux"
+              class="g-btn secondary"
+              href="https://github.com/burcuselgrigore30121/gramora-releases/releases/latest/download/Gramora-x86_64.AppImage"
+              rel="noopener noreferrer"
+            >Download Gramora-x86_64.AppImage</a>
+            <div class="g-hash-row">
+              <span class="g-hash-label">SHA-256</span>
+              <code class="g-hash-val" id="sha-linux-appimage">See SHA256SUMS.txt</code>
+            </div>
+          </article>
+
+          <article class="g-dl-card" id="card-android">
+            <div class="g-dl-head">
+              <div>
+                <h3>Android (APK)</h3>
+                <p class="g-xs g-muted">Companion app for Android 8.0+ (<code>.apk</code>)</p>
+              </div>
+              <span class="g-size-tag" id="size-android">—</span>
+            </div>
+            <a
+              id="link-android-alt"
+              class="g-btn secondary"
+              href="https://github.com/burcuselgrigore30121/gramora-releases/releases/latest/download/Gramora.apk"
+              rel="noopener noreferrer"
+            >Download Gramora.apk</a>
+            <div class="g-hash-row">
+              <span class="g-hash-label">SHA-256</span>
+              <code class="g-hash-val" id="sha-android">See SHA256SUMS.txt</code>
+            </div>
+          </article>
+        </div>
+
+        <div class="g-verify-bar">
+          <a
+            id="link-sha256"
+            class="g-link"
+            href="https://github.com/burcuselgrigore30121/gramora-releases/releases/latest/download/SHA256SUMS.txt"
+            rel="noopener noreferrer"
+          >View SHA256SUMS.txt</a>
+          <span class="g-sep" aria-hidden="true">·</span>
+          <a
+            id="link-releases"
+            class="g-link"
+            href="https://github.com/burcuselgrigore30121/gramora-releases/releases"
+            rel="noopener noreferrer"
+          >All GitHub Releases</a>
+        </div>
+      </section>
+
+      <!-- How to install -->
+      <section id="install" class="g-section">
+        <div class="g-section-head">
+          <span class="g-eyebrow">INSTALLATION</span>
+          <h2 class="g-h2">How to install on each platform</h2>
+        </div>
+
+        <div class="g-install-grid">
+          <div class="g-card">
+            <h3>Windows</h3>
+            <ol class="g-steps">
+              <li>Download <code>Gramora-Setup-x64.exe</code> and verify its SHA-256 checksum if desired (<code>Get-FileHash</code>).</li>
+              <li>Double-click the installer. Because this is an unsigned early beta, Windows SmartScreen may show a warning: click <strong>More info → Run anyway</strong>.</li>
+              <li>Gramora installs for your user account without admin rights. Uninstalling removes the app while keeping your database in <code>%LOCALAPPDATA%\Gramora</code>.</li>
+            </ol>
+          </div>
+
+          <div class="g-card">
+            <h3>Ubuntu / Debian (.deb)</h3>
+            <ol class="g-steps">
+              <li>Download <code>gramora_amd64.deb</code>.</li>
+              <li>Install with <code>sudo apt install ./gramora_amd64.deb</code>. Gramora appears in your application menu.</li>
+              <li>To remove later, run <code>sudo apt remove gramora</code>. Your workshop data in <code>~/.local/share/gramora</code> is preserved.</li>
+            </ol>
+          </div>
+
+          <div class="g-card">
+            <h3>Linux (AppImage)</h3>
+            <ol class="g-steps">
+              <li>Download <code>Gramora-x86_64.AppImage</code>.</li>
+              <li>Mark it executable and run it: <code>chmod +x Gramora-x86_64.AppImage &amp;&amp; ./Gramora-x86_64.AppImage</code>.</li>
+              <li>Your local database is stored in <code>~/.local/share/gramora</code>.</li>
+            </ol>
+          </div>
+
+          <div class="g-card">
+            <h3>Android (APK)</h3>
+            <ol class="g-steps">
+              <li>Download <code>Gramora.apk</code> on your phone and open the file.</li>
+              <li>When Android asks for permission, allow <strong>Install unknown apps</strong> for your browser or file manager.</li>
+              <li>Open Gramora and sign in with your account, or scan the QR code from Gramora desktop to connect over your local network.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Privacy -->
+      <section id="privacy" class="g-section">
+        <div class="g-section-head">
+          <span class="g-eyebrow">PRIVACY</span>
+          <h2 class="g-h2">Data storage, hosting, and account deletion</h2>
+        </div>
+
+        <div class="g-card g-prose">
+          <p>
+            <strong>Local mode:</strong> If you choose “Continue without account”, all workshop data stays strictly on your
+            computer (<code>~/.local/share/gramora</code> on Linux or <code>%LOCALAPPDATA%\Gramora</code> on Windows). Nothing is sent to our servers.
+          </p>
+          <p>
+            <strong>Cloud account mode:</strong> If you create an account to sync across devices, Gramora stores the workshop
+            records you enter (projects, estimates, filament spools, print runs, quotes, finance entries, and plate thumbnails)
+            on <strong>Microsoft Azure in Germany West Central (EU)</strong>. Local printer credentials (LAN IP address, Bambu access code,
+            serial numbers, Moonraker/OctoPrint/PrusaLink keys) remain on your computer and are never uploaded.
+          </p>
+          <p>
+            <strong>Authentication:</strong> User accounts and sign-in (email/password or Google) are handled by <strong>Clerk</strong>.
+            We do not sell personal data or run third-party advertising trackers.
+          </p>
+          <p>
+            <strong>Deleting your account:</strong> You can delete your account at any time inside Gramora under
+            <strong>Settings → Account → Delete account</strong>. Deletion permanently removes your cloud workshop data and your
+            Clerk account. You can export a full local backup before deleting.
+          </p>
+          <p id="privacy-note">
+            <strong>This download page:</strong> Uses zero analytics, zero cookies, zero external scripts, and zero external fonts.
+            QR pairing fragments (<code>#server=...&amp;ticket=...</code>) stay strictly inside your browser and are never transmitted over the network.
+          </p>
+        </div>
+      </section>
+
+      <!-- Terms (beta draft) -->
+      <section id="terms" class="g-section">
+        <div class="g-section-head">
+          <span class="g-eyebrow">TERMS · BETA DRAFT</span>
+          <h2 class="g-h2">Early access terms of use</h2>
+        </div>
+
+        <div class="g-card g-prose">
+          <p>
+            Gramora is currently distributed as an <strong>early beta</strong> preview. The software and optional cloud sync
+            service are provided “as is”, without warranty of uninterrupted availability or fitness for a particular commercial purpose.
+          </p>
+          <p>
+            You retain full ownership of the workshop data you enter and may export or delete it at any time. Please double-check
+            generated quotes, VAT/tax figures, and financial totals before issuing commercial invoices, and keep periodic local backups.
+          </p>
+          <p>
+            Do not attempt to disrupt the cloud API, bypass authentication, or access another user’s workspace. These draft beta
+            terms may be updated as Gramora progresses toward a stable release.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="g-footer">
+      <div class="g-footer-links">
+        <a href="https://github.com/burcuselgrigore30121/gramora-releases/releases/latest/download/SHA256SUMS.txt" rel="noopener noreferrer">SHA256SUMS.txt</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/burcuselgrigore30121/gramora-releases/releases" rel="noopener noreferrer">Releases</a>
+        <span aria-hidden="true">·</span>
+        <a href="#privacy">Privacy</a>
+        <span aria-hidden="true">·</span>
+        <a href="#terms">Terms</a>
+      </div>
+      <p class="g-xs g-faint">Gramora · Early access beta · No trackers, no external scripts.</p>
+    </footer>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

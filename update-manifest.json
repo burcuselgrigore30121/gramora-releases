@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "app": "Gramora",
+  "version": "2.6.0",
+  "published_at": "2026-12-29T19:29:15Z",
+  "notes": {
+    "ro": "- Cont Gramora în cloud și migrare sigură a datelor locale către cont, păstrând copia de pe calculator intactă.\n- Aplicație Android cu conectare prin cod QR, scanare coduri de bare pentru role și actualizări verificate.\n- Interfață reîmprospătată în română și engleză, cu exporturi PDF, CSV și Excel adaptate limbii și monedei atelierului.\n- Ghid de configurare inițială în 6 pași pentru imprimante, tarife, monedă și folderul de date.\n- Detectare automată a printurilor întrerupte și protecție sporită pentru sesiuni, cont și copii de siguranță.",
+    "en": "- Gramora cloud account with safe local-to-cloud migration that leaves your local workshop data untouched.\n- Android companion app with QR code pairing, spool barcode scanning, and verified updates.\n- Refreshed Romanian and English interface with PDF, CSV, and Excel exports matching your workshop language and currency.\n- 6-step first-run setup guide for printers, rates, currency, and your data folder.\n- Automatic detection of interrupted prints and stronger security for sessions, accounts, and backups."
+  },
+  "assets": {
+    "android": {
+      "url": "https://github.com/burcuselgrigore30121/gramora-releases/releases/download/v2.6.0/Gramora-2.6.0.apk",
+      "sha256": "93ed1c8acb1f2124c79d2635df2574e92328163d884fcb32d92ce51c404cf3a3",
+      "size_bytes": 27764220,
+      "min_android_sdk": 26
+    }
+  },
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "gramora-release-1",
+    "value": "Y6xvBQGvTyBYHYesbZhMaXoZmDrstsYtpTj9V7jTMvhXApFmqFFDGWXXfS+fvh+Ba4AYaIXv6Utt+ot50XTNBA=="
+  }
+}

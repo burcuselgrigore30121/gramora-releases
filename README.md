@@ -1,22 +1,21 @@
-# Gramora — descărcări / downloads
+# Gramora — downloads
 
-Aici sunt doar fișierele de instalare Gramora. Codul sursă nu este public.
-This repository only hosts Gramora installers. The source code is not public.
+Gramora is a desktop and Android app for 3D printing workshops: it tracks filament spools and AMS slots,
+reads print jobs from your slicer, calculates the real cost of every print and keeps your workshop finances in one place.
 
-**Ultima versiune / Latest release:** [Releases → Latest](../../releases/latest)
+This repository only hosts the installers and the download page. The source code is not public.
 
-## Windows
-1. Descarcă `Gramora-…-Setup-x64.exe`.
-2. Pornește-l. Installerul nu este încă semnat, așa că Windows poate afișa „Windows a protejat computerul”: apasă **Mai multe informații → Rulează oricum**.
-3. Nu sunt necesare drepturi de administrator. Datele stau în `%LOCALAPPDATA%\Gramora` și rămân pe disc și după dezinstalare.
+**Download page:** https://burcuselgrigore30121.github.io/gramora-releases/
+**Latest release:** [Releases → Latest](https://github.com/burcuselgrigore30121/gramora-releases/releases/latest)
+**Try it in the browser (demo data):** https://burcuselgrigore30121.github.io/gramora-demo/
 
-## Linux (x86_64)
-1. Descarcă `Gramora-…-x86_64.AppImage`.
-2. Fă-l executabil: click dreapta → Proprietăți → „Permite executarea ca program”, sau `chmod +x Gramora-*.AppImage`.
-3. Pornește-l cu dublu-click.
+| System | File |
+|---|---|
+| Windows 10/11 (x64) | `Gramora-Setup-x64.exe` — not code-signed yet: SmartScreen → **More info → Run anyway** |
+| Ubuntu / Debian | `gramora_amd64.deb` — `sudo apt install ./gramora_amd64.deb` |
+| Other Linux (x86_64) | `Gramora-x86_64.AppImage` — make it executable, then run it |
+| Android 8+ | `Gramora.apk` — allow installing from your browser when asked |
 
-## Verificare / Integrity
-Fiecare versiune are `SHA256SUMS.txt`. Pe Linux: `sha256sum -c SHA256SUMS.txt`. Pe Windows (PowerShell): `Get-FileHash .\Gramora-…-Setup-x64.exe -Algorithm SHA256`.
+Every release includes `SHA256SUMS.txt` (`sha256sum -c SHA256SUMS.txt`). Installed apps check for signed updates on their own.
 
-Versiunile „beta” sunt de test. Datele rămân doar pe calculatorul tău (mod local, fără cont).
-Beta versions are for testing. In local mode your data stays on your computer.
+Gramora is in **early beta**. Things may change, and feedback is welcome.
