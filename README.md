@@ -1,7 +1,8 @@
 # Gramora — downloads
 
-Gramora is a desktop and Android app for 3D printing workshops: it tracks filament spools and AMS slots,
-reads print jobs from your slicer, calculates the real cost of every print and keeps your workshop finances in one place.
+Find out what every print really costs. Gramora is a native desktop and Android app for 3D printing:
+it picks up print jobs from your slicer, tracks filament spools and AMS slots, calculates the real cost of every print
+and keeps your printer, filaments, projects and money in one place — synced across your devices with one account.
 
 This repository only hosts the installers and the download page. The source code is not public.
 

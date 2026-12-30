@@ -21,11 +21,12 @@
   var COPY = {
     en: {
       earlyAccessNote: "Early access — this is an early beta.",
-      heroTitle: "Cost tracking and telemetry for 3D printing workshops",
+      heroTitle: "Find out what every print really costs.",
+      heroSub: "Manage your printer, filaments, projects and money, effortlessly. Gramora tracks Bambu Lab printers (plus Klipper, PrusaLink, and OctoPrint), AMS slots, filament spools, multi-plate projects, client quotes, and finances across Windows, Linux, and Android.",
       heroDownloadCta: "Download Gramora",
       pairEyebrow: "CONNECT PHONE VIA QR",
       pairHeading: "Connect your phone to Gramora",
-      pairDesc: "Follow the two steps below to link the Android app to your workshop.",
+      pairDesc: "Follow the two steps below to link the Android app to your Gramora desktop.",
       pairServerLabel: "Server address",
       pairStep1: "1. Download the app",
       pairStep2: "2. Open Gramora and connect",
@@ -45,11 +46,12 @@
     },
     ro: {
       earlyAccessNote: "Acces timpuriu — versiune beta.",
-      heroTitle: "Costuri și telemetrie pentru ateliere de printare 3D",
+      heroTitle: "Află cât te costă fiecare print.",
+      heroSub: "Gestionează imprimanta, filamentele, proiectele și banii, fără efort. Gramora urmărește imprimantele Bambu Lab (plus Klipper, PrusaLink și OctoPrint), sloturile AMS, rolele de filament, proiectele multi-placă, ofertele și finanțele pe Windows, Linux și Android.",
       heroDownloadCta: "Descarcă Gramora",
       pairEyebrow: "CONECTARE TELEFON PRIN COD QR",
       pairHeading: "Conectează telefonul la Gramora",
-      pairDesc: "Urmează cei doi pași de mai jos pentru a lega aplicația Android de atelierul tău.",
+      pairDesc: "Urmează cei doi pași de mai jos pentru a lega aplicația Android de Gramora desktop.",
       pairServerLabel: "Adresă server",
       pairStep1: "1. Descarcă aplicația",
       pairStep2: "2. Deschide Gramora și conectează-te",
@@ -300,6 +302,7 @@
       var c = COPY[lang];
       setText("early-access-note", c.earlyAccessNote);
       setText("hero-title", c.heroTitle);
+      setText("hero-sub", c.heroSub);
       setText("hero-download-cta", c.heroDownloadCta);
       setText("pair-eyebrow", c.pairEyebrow);
       setText("pair-heading", c.pairHeading);

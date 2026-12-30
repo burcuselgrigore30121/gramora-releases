@@ -1,25 +1,25 @@
 {
   "files": {
     "Gramora-Setup-x64.exe": {
-      "sha256": "8f571beb64f066ef5d958e06806258b7e760fa3151fad10be8e2faa2fb8fd439",
-      "size": 33720967,
-      "size_human": "32.2 MB"
+      "sha256": "acd7ba230cd49d99441249978ceaaf196e8d895aca86366d69bc9cfc4f8e9d3a",
+      "size": 148526622,
+      "size_human": "141.6 MB"
     },
     "Gramora-x86_64.AppImage": {
-      "sha256": "ba3bacad76378b5ee3e2eebf93a8269679440397f5d184b5ac6fb982ba2a53b3",
-      "size": 54184440,
-      "size_human": "51.7 MB"
+      "sha256": "bc6b9f1b5f45a66343df5d36c2d4eb005cd12ea6d7e328ecd3a16b0ec7a843ff",
+      "size": 169613816,
+      "size_human": "161.8 MB"
     },
     "Gramora.apk": {
-      "sha256": "93ed1c8acb1f2124c79d2635df2574e92328163d884fcb32d92ce51c404cf3a3",
-      "size": 27764220,
+      "sha256": "5d924bbc49753cd029160ee75ea1e33d387ca1863854d6c1e28d8ca270f78550",
+      "size": 27764493,
       "size_human": "26.5 MB"
     },
     "gramora_amd64.deb": {
-      "sha256": "84ef22eac340c5e2e2d34da9f754bbde16027add16a6f2507ef409579a057d78",
-      "size": 48190674,
-      "size_human": "46.0 MB"
+      "sha256": "15fdfaef2107770ba41583ee1f5a4b049019d96f0268e9b27c029ef8b31b905f",
+      "size": 146037374,
+      "size_human": "139.3 MB"
     }
   },
-  "version": "2.6.0"
+  "version": "2.6.1"
 }

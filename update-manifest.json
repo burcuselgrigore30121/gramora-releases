@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "app": "Gramora",
-  "version": "2.6.0",
-  "published_at": "2026-12-29T19:29:15Z",
+  "version": "2.6.1",
+  "published_at": "2026-12-30T00:12:34Z",
   "notes": {
-    "ro": "- Cont Gramora în cloud și migrare sigură a datelor locale către cont, păstrând copia de pe calculator intactă.\n- Aplicație Android cu conectare prin cod QR, scanare coduri de bare pentru role și actualizări verificate.\n- Interfață reîmprospătată în română și engleză, cu exporturi PDF, CSV și Excel adaptate limbii și monedei atelierului.\n- Ghid de configurare inițială în 6 pași pentru imprimante, tarife, monedă și folderul de date.\n- Detectare automată a printurilor întrerupte și protecție sporită pentru sesiuni, cont și copii de siguranță.",
-    "en": "- Gramora cloud account with safe local-to-cloud migration that leaves your local workshop data untouched.\n- Android companion app with QR code pairing, spool barcode scanning, and verified updates.\n- Refreshed Romanian and English interface with PDF, CSV, and Excel exports matching your workshop language and currency.\n- 6-step first-run setup guide for printers, rates, currency, and your data folder.\n- Automatic detection of interrupted prints and stronger security for sessions, accounts, and backups."
+    "ro": "- Gramora pentru desktop este acum o aplicație nativă, în fereastra ei, nu un tab de browser.\n- Conectare cu Google sau cu email pe laptop și pe telefon, cu același cont și aceleași date.\n- Aplicația funcționează doar cu cont, cu sincronizare între dispozitive.\n- Animația de pornire: G-ul printat își păstrează culorile și se transformă lin în logo.\n- Pe Android: butonul Înapoi, iconița Gramora, fundal sub barele telefonului și senzație de aplicație nativă.\n- Preluare automată după Slice din OrcaSlicer, Creality Print, Elegoo, Anycubic, Qidi și altele, plus fișiere .bgcode de la Prusa.\n- Protecții de securitate suplimentare pentru fereastra aplicației și pentru server.",
+    "en": "- Gramora for desktop is now a native app in its own window, not a browser tab.\n- Sign in with Google or email on laptop and phone, with the same account and the same data.\n- The app now works with an account only, synced across your devices.\n- Startup animation: the printed G keeps its colours and morphs smoothly into the logo.\n- On Android: Back button, Gramora icon, background under the system bars and a native feel.\n- Automatic pickup after Slice from OrcaSlicer, Creality Print, Elegoo, Anycubic, Qidi and more, plus Prusa .bgcode files.\n- Extra security hardening for the app window and the server."
   },
   "assets": {
     "android": {
-      "url": "https://github.com/burcuselgrigore30121/gramora-releases/releases/download/v2.6.0/Gramora-2.6.0.apk",
-      "sha256": "93ed1c8acb1f2124c79d2635df2574e92328163d884fcb32d92ce51c404cf3a3",
-      "size_bytes": 27764220,
+      "url": "https://github.com/burcuselgrigore30121/gramora-releases/releases/download/v2.6.1/Gramora-2.6.1.apk",
+      "sha256": "5d924bbc49753cd029160ee75ea1e33d387ca1863854d6c1e28d8ca270f78550",
+      "size_bytes": 27764493,
       "min_android_sdk": 26
     }
   },
   "signature": {
     "alg": "Ed25519",
     "key_id": "gramora-release-1",
-    "value": "Y6xvBQGvTyBYHYesbZhMaXoZmDrstsYtpTj9V7jTMvhXApFmqFFDGWXXfS+fvh+Ba4AYaIXv6Utt+ot50XTNBA=="
+    "value": "RC9ORt6IYBVE1mmAKJrudeppLEMVS0q5Jg8QILdXy6izUPJdcItE3ZHLVIhij3E+8D8bO6P/0/WjcoSXM046DA=="
   }
 }

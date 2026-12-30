@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none';">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#0F1114">
-  <title>Gramora — 3D Printing Workshop Cost Tracking &amp; Telemetry</title>
+  <title>Gramora — Find out what every print really costs</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -40,7 +40,7 @@
       <section id="pair-banner" class="g-card g-pair hidden" aria-live="polite">
         <div class="g-eyebrow" id="pair-eyebrow">CONNECT PHONE VIA QR</div>
         <h2 id="pair-heading" class="g-h2">Connect your phone to Gramora</h2>
-        <p id="pair-desc" class="g-small g-muted">Follow the two steps below to link the Android app to your workshop.</p>
+        <p id="pair-desc" class="g-small g-muted">Follow the two steps below to link the Android app to your Gramora desktop.</p>
 
         <div class="g-server-box">
           <span class="g-xs g-muted" id="pair-server-label">Server address</span>
@@ -82,11 +82,11 @@
           <span id="early-access-note">Early access — this is an early beta.</span>
         </div>
 
-        <h1 id="hero-title">Cost tracking and telemetry for 3D printing workshops</h1>
+        <h1 id="hero-title">Find out what every print really costs.</h1>
         <p id="hero-sub" class="g-lead">
-          Gramora tracks Bambu Lab printers (plus Klipper, PrusaLink, and OctoPrint), AMS slots, filament spools,
-          multi-plate projects, client quotes, and workshop finances. Run it locally on your computer or sync across
-          desktop and Android with an optional cloud account.
+          Manage your printer, filaments, projects and money, effortlessly. Gramora tracks Bambu Lab printers (plus
+          Klipper, PrusaLink, and OctoPrint), AMS slots, filament spools, multi-plate projects, client quotes, and
+          finances across Windows, Linux, and Android.
         </p>
 
         <div class="g-hero-actions">
@@ -125,12 +125,12 @@
             <p>Groups plates into client projects, records failed or reprinted runs, and exports clean PDF quotes.</p>
           </li>
           <li class="g-feature-card">
-            <h3>Workshop finances</h3>
+            <h3>Finances &amp; profit</h3>
             <p>Tracks accepted orders, payments, receivables, filament purchases, and net profit with CSV and Excel exports.</p>
           </li>
           <li class="g-feature-card">
-            <h3>Local-first or synced</h3>
-            <p>Use Gramora completely offline on Windows or Linux, or sign in to sync your workshop live across computers and Android.</p>
+            <h3>Synced across devices</h3>
+            <p>Sign in with your Gramora account to sync your printers, spools, projects, and finances across Windows, Linux, and Android.</p>
           </li>
         </ul>
       </section>
@@ -140,7 +140,7 @@
         <div class="g-section-head">
           <span class="g-eyebrow">SCREENSHOTS</span>
           <h2 class="g-h2">Inside the demo workspace</h2>
-          <p class="g-small g-muted">Captured from Gramora Demo Mode using fictitious workshops, clients, and spools.</p>
+          <p class="g-small g-muted">Captured from Gramora Demo Mode using fictitious projects, clients, and spools.</p>
         </div>
 
         <div class="g-shots-grid">
@@ -157,7 +157,7 @@
             <figcaption>AMS slot assignments and remaining filament spool inventory</figcaption>
           </figure>
           <figure class="g-shot">
-            <img src="screenshots/finance.png" alt="Gramora Finance view showing sales, production cost, profit, and workshop expenses" loading="lazy">
+            <img src="screenshots/finance.png" alt="Gramora Finance view showing sales, production cost, profit, and expenses" loading="lazy">
             <figcaption>Monthly sales, production cost breakdown, receipts, and expenses</figcaption>
           </figure>
         </div>
@@ -322,7 +322,7 @@
             <ol class="g-steps">
               <li>Download <code>gramora_amd64.deb</code>.</li>
               <li>Install with <code>sudo apt install ./gramora_amd64.deb</code>. Gramora appears in your application menu.</li>
-              <li>To remove later, run <code>sudo apt remove gramora</code>. Your workshop data in <code>~/.local/share/gramora</code> is preserved.</li>
+              <li>To remove later, run <code>sudo apt remove gramora</code>. Your Gramora data in <code>~/.local/share/gramora</code> is preserved.</li>
             </ol>
           </div>
 
@@ -355,12 +355,12 @@
 
         <div class="g-card g-prose">
           <p>
-            <strong>Local mode:</strong> If you choose “Continue without account”, all workshop data stays strictly on your
-            computer (<code>~/.local/share/gramora</code> on Linux or <code>%LOCALAPPDATA%\Gramora</code> on Windows). Nothing is sent to our servers.
+            <strong>Local cache &amp; backups:</strong> Local database files and backups stay strictly on your
+            computer (<code>~/.local/share/gramora</code> on Linux or <code>%LOCALAPPDATA%\Gramora</code> on Windows) and are never removed when uninstalling or updating.
           </p>
           <p>
-            <strong>Cloud account mode:</strong> If you create an account to sync across devices, Gramora stores the workshop
-            records you enter (projects, estimates, filament spools, print runs, quotes, finance entries, and plate thumbnails)
+            <strong>Cloud account sync:</strong> When you sign in to sync across devices, Gramora stores the records
+            you enter (projects, estimates, filament spools, print runs, quotes, finance entries, and plate thumbnails)
             on <strong>Microsoft Azure in Germany West Central (EU)</strong>. Local printer credentials (LAN IP address, Bambu access code,
             serial numbers, Moonraker/OctoPrint/PrusaLink keys) remain on your computer and are never uploaded.
           </p>
@@ -370,7 +370,7 @@
           </p>
           <p>
             <strong>Deleting your account:</strong> You can delete your account at any time inside Gramora under
-            <strong>Settings → Account → Delete account</strong>. Deletion permanently removes your cloud workshop data and your
+            <strong>Settings → Account → Delete account</strong>. Deletion permanently removes your cloud data and your
             Clerk account. You can export a full local backup before deleting.
           </p>
           <p id="privacy-note">
@@ -393,7 +393,7 @@
             service are provided “as is”, without warranty of uninterrupted availability or fitness for a particular commercial purpose.
           </p>
           <p>
-            You retain full ownership of the workshop data you enter and may export or delete it at any time. Please double-check
+            You retain full ownership of the data you enter and may export or delete it at any time. Please double-check
             generated quotes, VAT/tax figures, and financial totals before issuing commercial invoices, and keep periodic local backups.
           </p>
           <p>
